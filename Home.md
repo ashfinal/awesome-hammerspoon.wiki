@@ -1,14 +1,14 @@
-## Run aria2 with rpc
+## Run aria2 with rpc enabled
 
 - ### Straightforward Method (suitable for test purpose or temporary tasks)
 
 Open the Terminal and run:
 
-``` bash
+``` shell
 aria2c --enable-rpc --rpc-listen-all rpc-allow-origin-all=true rpc-secret=token
 ```
 
-The disadvantage: you have to run this again and again, and don't even think about killing this process before the download is completed. :(
+The disadvantage: you have to run this again and again, and don't even think about killing the process before the download is completed. :(
 
 - ### "Complicated" Method (config once and forget about it 🎉)
 

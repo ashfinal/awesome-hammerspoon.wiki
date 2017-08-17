@@ -1,3 +1,3 @@
 Welcome to awesome-hammerspoon wiki! 
 
-Click right-side link to learn more.
+Click right-side links to learn more.

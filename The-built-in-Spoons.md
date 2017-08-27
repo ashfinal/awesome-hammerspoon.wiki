@@ -1,3 +1,5 @@
+> Spoons are intended to be pure-Lua plugins for users to use in their Hammerspoon configs. Users should be able to download a Spoon and quickly integrate it into their config without worrying about what it is doing internally.
+
  - **AClock.spoon/**
 
 Showing current time in digital. Default `on`. Shortcut: `opt + t`
@@ -68,4 +70,4 @@ Download Unsplash picture in background, and use it as wallpaper. Default `off`.
 
  - **WinWin.spoon/**
 
-Windows manipulation. Default `on`. Shortcut: None
+Windows manipulation. Default `on`. Shortcut: `opt + r`
